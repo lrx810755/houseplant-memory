@@ -2,6 +2,7 @@
 
 import os
 
+# One line in the plant's own voice: polite, pointed, and very thirsty.
 # The entry line: 129 characters, limit 200.
 # Written by this program to $MAKEFUN_OUTPUT_DIR/entry.txt, no trailing newline.
 LINE = "Thank you for the sunlight you meant to give me. My leaves have folded themselves into a polite little origami of disappointment."
